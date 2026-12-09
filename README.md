@@ -1,6 +1,5 @@
 # Zhao Liu · 刘钊
 
-Academic homepage and vKitchen research project.
+This repository keeps previous links working. Update the site in [the main repository](https://github.com/ZhaoLiu-res/zhaoliu-res.github.io).
 
-- [Academic homepage](https://zhaoliu-res.github.io/zhaoliu.github.io/) · [中文](https://zhaoliu-res.github.io/zhaoliu.github.io/zh.html)
-- [vKitchen](https://zhaoliu-res.github.io/zhaoliu.github.io/vKitchen/) · [中文](https://zhaoliu-res.github.io/zhaoliu.github.io/vKitchen/zh.html)
+[Academic homepage](https://zhaoliu-res.github.io/) · [vKitchen](https://zhaoliu-res.github.io/vKitchen/)
